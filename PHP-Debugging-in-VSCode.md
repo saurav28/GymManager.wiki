@@ -7,3 +7,7 @@ https://marketplace.visualstudio.com/items?itemName=felixfbecker.php-debug
 General Concepts for VS code debugging
 
 https://code.visualstudio.com/docs/editor/debugging
+
+Change the PHP installation in Mac
+
+https://gist.github.com/irazasyed/5987693

@@ -8,4 +8,13 @@ https://laravel.com/docs/6.x
 
 Authentication
 
-1.
+1. composer require laravel/ui --dev
+
+2 .php artisan ui vue --auth
+
+Will generate the classes
+
+3. generate the auth model with users table.
+
+php artisan migrate
+

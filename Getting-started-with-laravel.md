@@ -5,3 +5,7 @@ https://laravel.com/docs/6.x
 3. php artisan serve
 4. Already comes with a created .env file. .env file should not be committed into source control
 5. Symfony translation error https://stackoverflow.com/questions/58975559/symfony-component-debug-exception-fatalerrorexception-laravel-error
+
+Authentication
+
+1.
